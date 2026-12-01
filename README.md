@@ -1,4 +1,4 @@
-# Hi, I'm Luis Abellán 👋
+# Hi, I'm Luis Abellan 👋
 
 Full-stack developer and founder of [ABELLAN LABS SLU](https://abellanlabs.com), a one-person web-development studio in Ourense, Spain. I build websites, web apps and automations for businesses, and I work on Guidewire PolicyCenter and Enterprise Engage implementations for insurers.
 
